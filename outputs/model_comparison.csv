@@ -1,0 +1,6 @@
+Model,MAE (Lakhs),RMSE (Lakhs),R2 Score
+Linear Regression,4.74,6.24,0.924
+Ridge Regression,4.75,6.25,0.924
+Lasso Regression,4.88,6.43,0.919
+Random Forest,5.02,6.77,0.911
+Decision Tree,7.15,9.59,0.82
